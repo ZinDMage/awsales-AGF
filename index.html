@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Awsales & AGF — Proposta Comercial</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700;1,800;1,900&display=swap');
+  :root{--brand:#0A7AFF;--brand-light:#3D9AFF;--dark:#07070D;--dark-2:#0E0E18;--cream:#FDFBF7;--cream-2:#FAF8F3;--ink:#111827;--ink-2:#1F2937;--ink-3:#374151;--ink-muted:#6B7280;--ink-light:#9CA3AF;--gold:#C9A84C;--gold-light:#D4B968;--white:#FFFFFF;--green:#00C48C;--green-bg:rgba(0,196,140,.06);--red:#FF3B5C;--border:#E5E7EB;--border-light:#F3F4F6;--radius:16px;--radius-sm:12px;--radius-xs:8px;--shadow-xs:0 1px 2px rgba(0,0,0,.04);--shadow-md:0 4px 16px rgba(0,0,0,.08)}
+  *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink-3);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  [contenteditable="true"]{outline:none;border-radius:4px;transition:box-shadow .2s,background .2s;cursor:text}[contenteditable="true"]:hover{box-shadow:0 0 0 2px rgba(10,122,255,.12)}[contenteditable="true"]:focus{box-shadow:0 0 0 2px var(--brand);background:rgba(10,122,255,.02)}
+  .hero{background:linear-gradient(160deg,#07070D 0%,#0E1028 40%,#0A0A1A 100%);color:var(--white);padding:72px 24px 64px;position:relative;overflow:hidden;min-height:90vh;display:flex;align-items:center;justify-content:center}.hero::before{content:'';position:absolute;top:-30%;right:-15%;width:700px;height:700px;background:radial-gradient(circle,rgba(10,122,255,.1) 0%,transparent 65%);pointer-events:none}.hero::after{content:'';position:absolute;bottom:-20%;left:-10%;width:500px;height:500px;background:radial-gradient(circle,rgba(0,196,140,.06) 0%,transparent 65%);pointer-events:none}.hero-inner{max-width:780px;width:100%;position:relative;z-index:1}.hero-confidential{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:40px;font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:28px}.hero-confidential-dot{width:5px;height:5px;background:var(--gold);border-radius:50%;animation:pulse 2s infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}.hero-logo{font-size:18px;font-weight:700;letter-spacing:-.3px;color:rgba(255,255,255,.85);margin-bottom:48px}.hero-logo span{color:var(--brand)}.hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(34px,7vw,60px);font-weight:800;line-height:1.06;letter-spacing:-2px;margin-bottom:20px}.hero h1 em{font-style:italic;color:var(--gold-light)}.hero-sub{font-size:clamp(14px,2.2vw,17px);color:rgba(255,255,255,.42);max-width:540px;line-height:1.75}.hero-meta{margin-top:48px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding-top:28px;border-top:1px solid rgba(255,255,255,.07)}.hero-meta-item{display:flex;flex-direction:column;gap:4px}.hero-meta-label{font-size:10px;text-transform:uppercase;letter-spacing:1.8px;color:rgba(255,255,255,.25);font-weight:600}.hero-meta-value{font-size:13px;color:rgba(255,255,255,.7);font-weight:500}
+  .section{padding:80px 24px}.section-alt{background:var(--cream)}.inner{max-width:780px;margin:0 auto;position:relative;z-index:1}.section-tag{display:inline-flex;align-items:center;gap:10px;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:2.5px;color:var(--brand);margin-bottom:16px}.section-tag::before{content:'';width:24px;height:1px;background:currentColor}.section-tag.gold{color:var(--gold)}.section-tag.green{color:var(--green)}.section-tag.red{color:var(--red)}.section h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(26px,5.5vw,46px);font-weight:800;color:var(--ink);letter-spacing:-1.2px;line-height:1.12;margin-bottom:16px}.section h2 em{font-style:italic;color:var(--ink-2)}.section-desc{font-size:clamp(14px,1.8vw,16px);color:var(--ink-muted);max-width:560px;line-height:1.8;margin-bottom:48px}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.pillar{padding:32px 24px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);transition:box-shadow .25s,transform .25s}.pillar:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}.pillar-num{font-size:32px;font-weight:800;color:var(--brand);opacity:.3;font-family:'Playfair Display',serif;margin-bottom:16px}.pillar h3{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.pillar .pillar-sub{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:1.5px;color:var(--ink-light);margin-bottom:12px}.pillar p{font-size:13.5px;color:var(--ink-muted);line-height:1.7}
+  .scope-list{display:grid;grid-template-columns:1fr;gap:16px;margin-top:8px}.scope-item{display:flex;gap:20px;padding:24px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm)}.scope-num{font-size:18px;font-weight:800;color:var(--brand);opacity:.5;flex-shrink:0;padding-top:2px}.scope-item h4{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:4px}.scope-item p{font-size:13.5px;color:var(--ink-muted);line-height:1.65}
+  .tech-list{display:grid;grid-template-columns:1fr;gap:12px}.tech-item{display:flex;gap:16px;padding:20px 24px;background:var(--cream);border-radius:var(--radius-xs);align-items:flex-start}.tech-arrow{font-size:16px;color:var(--brand);font-weight:700;flex-shrink:0;padding-top:1px}.tech-item h4{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:4px}.tech-item p{font-size:13.5px;color:var(--ink-muted);line-height:1.65}
+  .guarantee-section{padding:80px 24px;background:var(--cream)}.guarantee-wrap{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:60px}.guarantee-card{background:linear-gradient(165deg,#1A1A30 0%,#12121F 50%,#0D0D18 100%);border-radius:16px;padding:52px 48px;max-width:460px;width:100%;position:relative;overflow:hidden;flex-shrink:0}.guarantee-card::before{content:'';position:absolute;top:-30%;right:-20%;width:400px;height:400px;background:radial-gradient(circle,rgba(255,255,255,.03) 0%,transparent 60%);pointer-events:none}.guarantee-card .section-tag{color:var(--green);margin-bottom:20px;position:relative;z-index:1}.guarantee-card .section-tag::before{background:var(--green)}.guarantee-card h2{color:var(--white);position:relative;z-index:1;font-size:clamp(30px,4.5vw,44px);line-height:1.08;letter-spacing:-1.2px}.guarantee-card .g-desc{font-size:14.5px;color:rgba(255,255,255,.38);line-height:1.75;margin:18px 0 32px;position:relative;z-index:1}.g-items{display:flex;flex-direction:column;gap:10px;position:relative;z-index:1}.g-item{display:flex;gap:14px;padding:16px 18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);border-radius:10px;align-items:flex-start}.g-item-icon{width:30px;height:30px;border-radius:50%;border:1.5px solid rgba(201,168,76,.45);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--gold)}.g-item-icon svg{width:13px;height:13px}.g-item h4{font-size:14px;font-weight:700;color:var(--white);margin-bottom:3px}.g-item p{font-size:13px;color:rgba(255,255,255,.35);line-height:1.55}.guarantee-shield{display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0}.shield-svg{width:200px;height:220px;margin-bottom:24px}.g-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:3px;color:var(--ink-muted);text-align:center}.g-val{font-family:'Playfair Display',Georgia,serif;font-size:17px;font-style:italic;color:var(--ink-2);text-align:center;margin-top:4px}
+  .pricing-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.pricing-card{padding:32px 28px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);transition:box-shadow .25s}.pricing-card.highlight{border-color:var(--gold);background:linear-gradient(135deg,#FFFDF5 0%,#FFF9E8 100%)}.pricing-card:hover{box-shadow:var(--shadow-md)}.pricing-label{font-size:12px;font-weight:600;color:var(--ink-muted);margin-bottom:16px}.pricing-label.gold{color:var(--gold)}.pricing-val{font-size:clamp(28px,5vw,38px);font-weight:800;color:var(--ink);font-family:'Playfair Display',serif;margin-bottom:4px}.pricing-val span{font-size:14px;font-weight:500;color:var(--ink-light)}.pricing-strike{font-size:14px;color:var(--ink-light);text-decoration:line-through;margin-bottom:4px}.pricing-note{font-size:13px;color:var(--ink-muted);line-height:1.65;margin-top:12px}
+  .timeline{display:grid;grid-template-columns:1fr;gap:0}.tl-item{display:flex;gap:20px;padding:24px 0;border-bottom:1px solid var(--border)}.tl-item:last-child{border-bottom:none}.tl-badge{min-width:56px;height:56px;border-radius:var(--radius-sm);background:rgba(10,122,255,.05);color:var(--brand);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;flex-shrink:0}.tl-badge strong{font-size:14px;letter-spacing:0}.tl-content h4{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:4px}.tl-content .tl-phase{font-size:11px;font-weight:600;color:var(--brand);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}.tl-content p{font-size:13.5px;color:var(--ink-muted);line-height:1.6}
+  .stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:40px 0}.stat-card{text-align:center;padding:28px 16px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm)}.stat-val{font-size:42px;font-weight:800;color:var(--ink);font-family:'Playfair Display',serif;line-height:1}.stat-val span{color:var(--brand);font-size:22px}.stat-lbl{font-size:12px;color:var(--ink-muted);margin-top:8px}.client-tags-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--ink-light);margin-bottom:14px}.client-tags{display:flex;flex-wrap:wrap;gap:8px}.client-tag{padding:8px 18px;background:var(--cream);border:1px solid var(--border);border-radius:40px;font-size:13px;font-weight:500;color:var(--ink-2)}
+  .resp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.resp-card{padding:28px 24px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--white)}.resp-card h3{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:16px}.resp-line{font-size:14px;color:var(--ink-muted);line-height:1.65;padding:8px 0;border-bottom:1px solid var(--border-light)}.resp-line:last-child{border-bottom:none}
+  .steps-list{display:grid;grid-template-columns:1fr;gap:12px}.step-card{display:flex;gap:16px;padding:20px 24px;background:var(--cream);border:1px solid var(--border);border-radius:var(--radius-sm);align-items:flex-start}.step-icon{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:14px}.step-icon.blue{background:rgba(10,122,255,.08);color:var(--brand)}.step-icon.green{background:rgba(0,196,140,.08);color:var(--green)}.step-title{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:3px}.step-desc{font-size:13px;color:var(--ink-muted);line-height:1.6}.reminder{margin-top:28px;padding:18px 24px;background:var(--green-bg);border:1px solid rgba(0,196,140,.12);border-radius:var(--radius-xs);font-size:14px;color:var(--ink-muted);line-height:1.65}.reminder strong{color:var(--ink)}
+  .alert-box{margin-bottom:40px;padding:18px 24px;background:rgba(201,168,76,.06);border:1px solid rgba(201,168,76,.2);border-radius:var(--radius-xs);font-size:14px;color:var(--ink-muted);line-height:1.65}.alert-box strong{color:var(--gold)}
+  .cta-section{padding:80px 24px;background:linear-gradient(160deg,#07070D 0%,#0E1028 40%,#0A0A1A 100%);color:var(--white);position:relative;overflow:hidden;text-align:center}.cta-section::before{content:'';position:absolute;top:-30%;left:50%;transform:translateX(-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(10,122,255,.08) 0%,transparent 65%);pointer-events:none}.cta-inner{max-width:600px;margin:0 auto;position:relative;z-index:1}.cta-pre{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:2px;color:rgba(255,255,255,.3);margin-bottom:16px}.cta-section h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(24px,5vw,40px);font-weight:800;color:var(--white);letter-spacing:-1px;line-height:1.12;margin-bottom:16px}.cta-section h2 em{font-style:italic;color:rgba(255,255,255,.6)}.cta-desc{font-size:15px;color:rgba(255,255,255,.4);line-height:1.7;margin-bottom:40px}.cta-contact{display:flex;flex-direction:column;align-items:center;gap:4px;margin-bottom:8px}.cta-name{font-size:17px;font-weight:700;color:var(--white)}.cta-role{font-size:13px;color:rgba(255,255,255,.4)}.cta-links{display:flex;justify-content:center;gap:24px;margin-top:16px}.cta-link{display:flex;flex-direction:column;align-items:center;gap:2px}.cta-link-val{font-size:13px;font-weight:600;color:var(--brand-light)}.cta-link-label{font-size:10px;color:rgba(255,255,255,.25);text-transform:uppercase;letter-spacing:1px}.footer{padding:24px;text-align:center;font-size:11px;color:rgba(255,255,255,.2);background:var(--dark);border-top:1px solid rgba(255,255,255,.04)}
+
+  /* 50+ Agents callout */
+  .agents-callout{display:flex;gap:28px;padding:28px 32px;background:linear-gradient(135deg,#F0F7FF 0%,#E8F2FF 100%);border:1px solid rgba(10,122,255,.15);border-radius:var(--radius-sm);margin-bottom:32px;align-items:flex-start}.agents-callout-left{display:flex;flex-direction:column;align-items:center;flex-shrink:0;min-width:72px}.agents-num{font-family:'Playfair Display',Georgia,serif;font-size:48px;font-weight:800;color:var(--brand);line-height:1}.agents-num span{font-size:28px}.agents-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--brand);opacity:.6;text-align:center;margin-top:4px}.agents-callout-body h4{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:8px}.agents-callout-body p{font-size:13.5px;color:var(--ink-muted);line-height:1.7}.agents-callout-body em{font-style:normal;color:var(--brand);font-weight:500}
+  @media(max-width:768px){.agents-callout{flex-direction:column;gap:16px;padding:22px 20px}.agents-callout-left{flex-direction:row;gap:12px;align-items:center;min-width:unset}}
+
+  /* Leakage */
+  .leakage-section{background:var(--white)}.leakage-items{display:grid;grid-template-columns:1fr;gap:12px}.leakage-item{display:flex;gap:20px;padding:24px;background:var(--white);border:1px solid var(--border);border-left:3px solid rgba(255,59,92,.3);border-radius:var(--radius-sm);transition:box-shadow .25s}.leakage-item:hover{box-shadow:var(--shadow-md)}.leak-left{display:flex;flex-direction:column;align-items:center;gap:6px;flex-shrink:0;min-width:52px}.leak-icon{width:28px;height:28px;border-radius:8px;background:rgba(255,59,92,.08);color:var(--red);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800}.leak-num{font-family:'Playfair Display',Georgia,serif;font-size:17px;font-weight:800;color:var(--red);text-align:center;line-height:1}.leak-body h4{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:6px}.leak-body p{font-size:13.5px;color:var(--ink-muted);line-height:1.65}
+
+  @media(max-width:768px){.hero{padding:56px 20px 48px;min-height:auto}.hero h1{font-size:clamp(28px,9vw,42px)}.hero-meta{grid-template-columns:repeat(2,1fr);gap:16px}.pillars{grid-template-columns:1fr}.guarantee-wrap{flex-direction:column;gap:40px}.guarantee-card{max-width:100%;padding:40px 28px}.shield-svg{width:160px;height:176px}.pricing-grid{grid-template-columns:1fr}.stats-row{grid-template-columns:1fr}.resp-grid{grid-template-columns:1fr}.section{padding:56px 18px}.cta-links{flex-direction:column;gap:12px}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero"><div class="hero-inner">
+  <div class="hero-confidential"><div class="hero-confidential-dot"></div> Proposta Comercial Confidencial</div>
+  <div class="hero-logo">Aw<span>sales</span></div>
+  <h1 contenteditable="true">SDR com IA e automação de vendas para a <em>AGF.</em></h1>
+  <p class="hero-sub" contenteditable="true">Um time enxuto de 3 pessoas não pode gastar tempo qualificando leads manualmente. A Awsales assume o SDR, filtra os leads de high ticket prontos para reunião e recupera abandonos de carrinho — sem ampliar o headcount.</p>
+  <div class="hero-meta">
+    <div class="hero-meta-item"><span class="hero-meta-label">Preparado para</span><span class="hero-meta-value" contenteditable="true">Vitor Guerrero</span></div>
+    <div class="hero-meta-item"><span class="hero-meta-label">Data</span><span class="hero-meta-value" contenteditable="true">23 de Abril, 2026</span></div>
+    <div class="hero-meta-item"><span class="hero-meta-label">Validade</span><span class="hero-meta-value" contenteditable="true">30 dias</span></div>
+    <div class="hero-meta-item"><span class="hero-meta-label">Responsável</span><span class="hero-meta-value" contenteditable="true">Arthur Betônico</span></div>
+  </div>
+</div></section>
+
+<!-- REVENUE LEAKAGE -->
+<section class="section leakage-section"><div class="inner">
+  <div class="section-tag red">Diagnóstico · Revenue Leakage</div>
+  <h2 contenteditable="true">Onde a AGF está <em>perdendo receita hoje.</em></h2>
+  <p class="section-desc" contenteditable="true">Com 2.000 a 3.000 leads por mês fora de lançamento — e até 5.000 durante — um time de 3 pessoas sem estrutura de SDR não consegue cobrir os dois fluxos com qualidade. O resultado é previsível.</p>
+  <div class="leakage-items">
+
+    <div class="leakage-item">
+      <div class="leak-left">
+        <div class="leak-icon">↓</div>
+        <div class="leak-num" contenteditable="true">SDR</div>
+      </div>
+      <div class="leak-body">
+        <h4 contenteditable="true">Qualificação de high ticket manual e inconsistente</h4>
+        <p contenteditable="true">O time comercial enxuto realiza a qualificação de leads de consultoria (R$10k–R$50k/ano) e clube (R$35k) de forma manual. Isso gera reuniões mal preparadas, tempo desperdiçado com leads fora do momento de compra e energia do time deslocada da venda em si.</p>
+      </div>
+    </div>
+
+    <div class="leakage-item">
+      <div class="leak-left">
+        <div class="leak-icon">↓</div>
+        <div class="leak-num" contenteditable="true">0 FUP</div>
+      </div>
+      <div class="leak-body">
+        <h4 contenteditable="true">Abandono de carrinho sem follow-up estruturado</h4>
+        <p contenteditable="true">Leads de produtos low ticket (AGF+, app ~R$30/mês) que abandonam o carrinho ficam sem abordagem — o time não tem capacidade de cobrir esse volume junto ao fluxo de high ticket. Receita recorrente de assinatura é perdida sem nenhuma tentativa de recuperação.</p>
+      </div>
+    </div>
+
+    <div class="leakage-item">
+      <div class="leak-left">
+        <div class="leak-icon">↓</div>
+        <div class="leak-num" contenteditable="true">3–5k</div>
+      </div>
+      <div class="leak-body">
+        <h4 contenteditable="true">Volume de lançamento sem cobertura proporcional</h4>
+        <p contenteditable="true">A cada lançamento trimestral, o volume de leads salta para 4.000–5.000/mês. O time de 3 pessoas não escala nesse ritmo — leads gerados com investimento em mídia ficam sem abordagem adequada no pico de intenção de compra.</p>
+      </div>
+    </div>
+
+    <div class="leakage-item">
+      <div class="leak-left">
+        <div class="leak-icon">↓</div>
+        <div class="leak-num" contenteditable="true">LTV</div>
+      </div>
+      <div class="leak-body">
+        <h4 contenteditable="true">Tempo do time alocado em triagem, não em fechamento</h4>
+        <p contenteditable="true">Vendedores sem senioridade que deveriam fechar consultoria e clube gastam energia triando leads que não estão prontos. O custo de oportunidade é alto: cada hora de qualificação manual é uma hora a menos de negociação com leads quentes.</p>
+      </div>
+    </div>
+
+  </div>
+</div></section>
+
+<!-- TECNOLOGIA -->
+<section class="section"><div class="inner">
+  <div class="section-tag gold">Tecnologia Proprietária</div>
+  <h2 contenteditable="true">Três pilares da plataforma <em>AURA.</em></h2>
+  <p class="section-desc" contenteditable="true">Construída para o contexto de educação financeira e wealth — onde o lead não quer ser atendido por um bot, quer ser atendido por alguém que entende de investimentos. A AURA entrega 100% de humanização com autonomia total.</p>
+  <div class="pillars">
+    <div class="pillar"><div class="pillar-num">01</div><h3 contenteditable="true">Agent Builder</h3><div class="pillar-sub">Construtor</div><p contenteditable="true">Base de conhecimento construída via web scraping dos produtos AGF: consultoria, clube, AGF+ e aplicativo. O agente absorve o método, os critérios de qualificação de high ticket e as objeções reais do público investidor antes do primeiro disparo.</p></div>
+    <div class="pillar"><div class="pillar-num">02</div><h3 contenteditable="true">Execution Engine</h3><div class="pillar-sub">Motor</div><p contenteditable="true">Integração nativa com HubSpot — fluxo de dados ativo e rápido desde o primeiro dia. Orquestra múltiplos agentes especializados no mesmo número de WhatsApp, com handoff para humano quando o lead demonstra intenção real de compra.</p></div>
+    <div class="pillar"><div class="pillar-num">03</div><h3 contenteditable="true">Optimization Brain</h3><div class="pillar-sub">Cérebro · Maior Diferencial</div><p contenteditable="true">Response Guard Rails valida todas as respostas antes do envio — zero alucinação sobre patrimônio, produtos e condições de contrato. O agente aprende com cada conversa assumida pelo humano e ajusta seus argumentos em tempo real, sem intervenção manual.</p></div>
+  </div>
+</div></section>
+
+<!-- ESCOPO -->
+<section class="section section-alt"><div class="inner">
+  <div class="section-tag">Escopo da Solução</div>
+  <h2 contenteditable="true">Três agentes para os dois fluxos <em>da AGF.</em></h2>
+  <p class="section-desc" contenteditable="true">A solução cobre os dois gargalos mapeados — SDR para high ticket e recuperação de low ticket — com um agente adicional para proteger o show-up nas reuniões agendadas.</p>
+
+  <div class="agents-callout">
+    <div class="agents-callout-left">
+      <div class="agents-num">50<span>+</span></div>
+      <div class="agents-label">agentes disponíveis</div>
+    </div>
+    <div class="agents-callout-body">
+      <h4>Os 3 agentes abaixo são o ponto de entrada — não o limite.</h4>
+      <p>A Awsales possui um marketplace com mais de 50 agentes validados, cada um especializado em uma etapa do funil ou operação comercial: <em>Meeting Recovery, Concierge de Lançamento, Reativação de Base, Upsell Autônomo, Onboarding de Compra, NPS Conversacional</em> e muitos outros. A proposta comercial cobre a implementação de todos — o ramp-up é feito de forma progressiva conforme os resultados de cada frente são validados.</p>
+    </div>
+  </div>
+
+  <div class="scope-list">
+    <div class="scope-item"><div class="scope-num">1.</div><div><h4 contenteditable="true">SDR Agent (Qualificador de High Ticket)</h4><p contenteditable="true">Recebe os leads de consultoria e clube, conduz a qualificação de perfil de patrimônio e momento de compra de forma conversacional e humanizada, e agenda a reunião comercial apenas com leads prontos. O time fecha — a IA filtra. Integração direta com HubSpot para atualização automática de estágio e dados do lead.</p></div></div>
+    <div class="scope-item"><div class="scope-num">2.</div><div><h4 contenteditable="true">Cart Recovery Agent (Recuperação AGF+ e Low Ticket)</h4><p contenteditable="true">Aborda leads que abandonaram a assinatura do AGF+ e do aplicativo com cadência inteligente via WhatsApp API Oficial. Cria follow-up personalizado por perfil, sem depender de ferramentas externas de disparo. Libera o time comercial para focar 100% em high ticket.</p></div></div>
+    <div class="scope-item"><div class="scope-num">3.</div><div><h4 contenteditable="true">Meeting Keeper (Garantia de Comparecimento)</h4><p contenteditable="true">Ativado automaticamente após o agendamento feito pelo SDR Agent. Confirma presença, reengage o lead antes da reunião com contexto de valor e reduz o no-show — garantindo que o tempo do vendedor seja usado em reuniões que de fato acontecem.</p></div></div>
+  </div>
+</div></section>
+
+<!-- ENTREGA TÉCNICA -->
+<section class="section"><div class="inner">
+  <div class="section-tag">Entrega Técnica</div>
+  <h2 contenteditable="true">O que está incluso na <em>implantação.</em></h2>
+  <p class="section-desc" contenteditable="true">Do onboarding ao Go-Live em 7 dias. A AGF fornece os insumos; a Awsales faz toda a estruturação, integração e validação.</p>
+  <div class="tech-list">
+    <div class="tech-item"><div class="tech-arrow">→</div><div><h4 contenteditable="true">Construção da Base de Conhecimento</h4><p contenteditable="true">Web scraping das landing pages dos produtos AGF e ingestão de materiais de vendas, critérios de qualificação de patrimônio e objeções mapeadas pela equipe comercial. Os agentes aprendem antes do primeiro disparo.</p></div></div>
+    <div class="tech-item"><div class="tech-arrow">→</div><div><h4 contenteditable="true">Integração Nativa HubSpot</h4><p contenteditable="true">Conexão direta com o CRM — atualização automática de estágio do lead, registro de interações e agendamento de reuniões. Fluxo de dados ativo desde o primeiro dia, sem necessidade de integração customizada complexa.</p></div></div>
+    <div class="tech-item"><div class="tech-arrow">→</div><div><h4 contenteditable="true">Infraestrutura WhatsApp API Oficial</h4><p contenteditable="true">Suporte completo como Meta Tech Provider para ativação e aprovação de templates. Múltiplos agentes especializados operando no mesmo número, com orquestrador de intenção direcionando o lead ao agente correto.</p></div></div>
+    <div class="tech-item"><div class="tech-arrow">→</div><div><h4 contenteditable="true">Response Guard Rails — Anti-Alucinação</h4><p contenteditable="true">Camada de validação que revisa todas as respostas antes do envio ao lead. Nenhuma informação sobre patrimônio mínimo, valores de consultoria ou condições de contrato é enviada sem validação — crítico para o contexto de wealth management.</p></div></div>
+    <div class="tech-item"><div class="tech-arrow">→</div><div><h4 contenteditable="true">Marketplace de Agentes Validados</h4><p contenteditable="true">A AGF se beneficia do know-how de SDR e qualificação de wealth que já funcionou em outros clientes do setor (Leão de Siqueira, Simple Invest), sem compartilhamento de dados — apenas aproveitamento de padrões validados.</p></div></div>
+  </div>
+</div></section>
+
+<!-- GARANTIA -->
+<section class="guarantee-section"><div class="guarantee-wrap">
+  <div class="guarantee-card">
+    <div class="section-tag green">Risco Zero</div>
+    <h2>Money-Back<br>Guarantee.</h2>
+    <p class="g-desc" contenteditable="true">Teste A/B de 30 dias a partir da ativação. Se a Awsales não entregar eficiência operacional superior ao funil atual da AGF, o valor de setup é integralmente estornado.</p>
+    <div class="g-items">
+      <div class="g-item"><div class="g-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div><div><h4 contenteditable="true">Teste A/B de 30 Dias</h4><p contenteditable="true">Comparação direta entre o agente SDR e o processo de qualificação manual atual, em canal controlado.</p></div></div>
+      <div class="g-item"><div class="g-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div><div><h4 contenteditable="true">Setup 100% Reembolsável</h4><p contenteditable="true">Se a solução não gerar eficiência operacional mensurável, os R$10.000 são estornados integralmente. Risco financeiro zero.</p></div></div>
+      <div class="g-item"><div class="g-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div><div><h4 contenteditable="true">Compromisso Contratual</h4><p contenteditable="true">A garantia é formalizada em contrato antes do início da implantação, sem cláusulas de escape.</p></div></div>
+    </div>
+  </div>
+  <div class="guarantee-shield">
+    <svg class="shield-svg" viewBox="0 0 200 230" fill="none" xmlns="http://www.w3.org/2000/svg"><polygon points="100,12 175,48 175,155 100,195 25,155 25,48" fill="none" stroke="#C0B8A0" stroke-width=".7" opacity=".3"/><circle cx="24" cy="120" r="3" fill="#90A8C0" opacity=".5"/><circle cx="176" cy="100" r="3" fill="#90A8C0" opacity=".5"/><circle cx="100" cy="192" r="2.5" fill="#90A8C0" opacity=".35"/><path d="M100,38 C100,38 158,56 166,60 C166,118 157,162 100,190 C43,162 34,118 34,60 C42,56 100,38 100,38Z" fill="url(#s1ct)" stroke="#B8A870" stroke-width="1" opacity=".85"/><path d="M100,50 C100,50 148,65 155,68 C155,118 147,155 100,180 C53,155 45,118 45,68 C52,65 100,50 100,50Z" fill="url(#s2ct)" opacity=".4"/><ellipse cx="100" cy="108" rx="30" ry="34" fill="url(#s3ct)" opacity=".5"/><circle cx="100" cy="104" r="24" fill="#00C48C" opacity=".12"/><circle cx="100" cy="104" r="16" fill="#00C48C" opacity=".2"/><polyline points="91,104 97,111 111,96" fill="none" stroke="#00C48C" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><defs><radialGradient id="s1ct" cx="50%" cy="35%" r="65%"><stop offset="0%" stop-color="#EDE8D4"/><stop offset="100%" stop-color="#C8C0A8"/></radialGradient><radialGradient id="s2ct" cx="50%" cy="38%" r="55%"><stop offset="0%" stop-color="#F5F0E0" stop-opacity=".6"/><stop offset="100%" stop-color="#D8D0BC" stop-opacity="0"/></radialGradient><radialGradient id="s3ct" cx="50%" cy="45%" r="50%"><stop offset="0%" stop-color="#E0DCC8" stop-opacity=".8"/><stop offset="100%" stop-color="#D0C8B0" stop-opacity="0"/></radialGradient></defs></svg>
+    <div class="g-label">GARANTIA CONTRATUAL</div>
+    <div class="g-val">30 dias · 100% reembolso</div>
+  </div>
+</div></section>
+
+<!-- INVESTIMENTO -->
+<section class="section"><div class="inner">
+  <div class="section-tag">Investimento</div>
+  <h2 contenteditable="true">Condição especial para <em>fechamento em abril.</em></h2>
+  <p class="section-desc" contenteditable="true">Modelo de custo variável por lead — a AGF paga proporcional ao volume trabalhado. Mensalidade fixa cobre a tecnologia, o Account Manager e toda a equipe de suporte dedicada.</p>
+  <div class="alert-box"><strong>⚡ Condição válida até 30 de abril:</strong> Setup de R$15.000 com desconto para R$10.000 para projetos aprovados em abril, com início de implementação garantido em maio.</div>
+  <div class="pricing-grid">
+    <div class="pricing-card highlight">
+      <div class="pricing-label gold">Setup — Implantação (3 Agentes) · Condição Abril</div>
+      <div class="pricing-strike">De R$ 15.000</div>
+      <div class="pricing-val" contenteditable="true">R$ 10.000</div>
+      <div class="pricing-val"><span>pagamento único · 100% reembolsável</span></div>
+      <p class="pricing-note" contenteditable="true">Construção dos 3 agentes (SDR Agent, Cart Recovery e Meeting Keeper), base de conhecimento AGF, integração nativa HubSpot, WhatsApp API Oficial e todas as validações. Go-Live em 7 dias após onboarding.</p>
+    </div>
+    <div class="pricing-card">
+      <div class="pricing-label">Operação Mensal + Variável</div>
+      <div class="pricing-val" contenteditable="true">R$ 2.500</div>
+      <div class="pricing-val"><span>por mês + R$ 1 a R$ 6 por lead</span></div>
+      <p class="pricing-note" contenteditable="true">Inclui Account Manager dedicado, equipe de suporte, manutenção e relatórios de performance. Custo variável composto por tokens LLM, API da Meta e banco de dados — proporcional ao volume de leads trabalhados por mês.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- CRONOGRAMA -->
+<section class="section section-alt"><div class="inner">
+  <div class="section-tag">Cronograma</div>
+  <h2 contenteditable="true">7 dias para <em>Go-Live.</em></h2>
+  <p class="section-desc" contenteditable="true">Aprovação em abril garante início da implementação em maio, dentro do prazo acelerado de 7 dias.</p>
+  <div class="timeline">
+    <div class="tl-item"><div class="tl-badge"><span>Fase</span><strong>1</strong></div><div class="tl-content"><div class="tl-phase">Dia 1 — Onboarding</div><h4 contenteditable="true">Reunião de Onboarding e Insumos</h4><p contenteditable="true">Acesso ao HubSpot, WhatsApp e materiais de produto AGF. Mapeamento dos critérios de qualificação de high ticket (patrimônio mínimo, perfil de investidor) e regras de abordagem por linha de produto.</p></div></div>
+    <div class="tl-item"><div class="tl-badge"><span>Fase</span><strong>2</strong></div><div class="tl-content"><div class="tl-phase">Dias 2 a 4</div><h4 contenteditable="true">Construção dos Agentes e Base de Conhecimento</h4><p contenteditable="true">Desenvolvimento do SDR Agent com critérios de qualificação de wealth, Cart Recovery para AGF+ e Meeting Keeper pós-agendamento. Response Guard Rails configurado para o contexto financeiro.</p></div></div>
+    <div class="tl-item"><div class="tl-badge"><span>Fase</span><strong>3</strong></div><div class="tl-content"><div class="tl-phase">Dias 5 a 6</div><h4 contenteditable="true">Integração e Validação</h4><p contenteditable="true">Conexão com HubSpot (atualização de estágio, agendamento), WhatsApp API Oficial e verificação de integração com a plataforma de checkout (Vinde). Testes de jornada completa com cenários reais de qualificação.</p></div></div>
+    <div class="tl-item"><div class="tl-badge"><span>Fase</span><strong>4</strong></div><div class="tl-content"><div class="tl-phase">Dia 7</div><h4 contenteditable="true">Go-Live + Início do Teste A/B</h4><p contenteditable="true">3 agentes em produção. SDR Agent recebendo leads de consultoria e clube. Cart Recovery ativo para AGF+. Teste A/B de 30 dias iniciado com dashboards de performance em tempo real.</p></div></div>
+  </div>
+</div></section>
+
+<!-- TRACK RECORD -->
+<section class="section"><div class="inner">
+  <div class="section-tag">Track Record</div>
+  <h2 contenteditable="true">Resultados comprovados <em>em wealth e educação financeira.</em></h2>
+  <p class="section-desc" contenteditable="true">A Awsales atende clientes de gestão de patrimônio e serviços de consultoria financeira — o público que não aceita ser atendido por bot e exige precisão em cada resposta.</p>
+  <div class="stats-row">
+    <div class="stat-card"><div class="stat-val">6<span>x</span></div><div class="stat-lbl">mais conversão vs. funil médio de mercado</div></div>
+    <div class="stat-card"><div class="stat-val">7<span>d</span></div><div class="stat-lbl">para Go-Live após aprovação</div></div>
+    <div class="stat-card"><div class="stat-val">100<span>%</span></div><div class="stat-lbl">humanizado — sem aparência de bot</div></div>
+  </div>
+  <div class="client-tags-label">Clientes que confiam na Awsales</div>
+  <div class="client-tags">
+    <span class="client-tag">Leão de Siqueira</span>
+    <span class="client-tag">Simple Invest</span>
+    <span class="client-tag">G4 Educação</span>
+    <span class="client-tag">Grupo Vitru (Unicesumar)</span>
+    <span class="client-tag">Gran Concursos</span>
+    <span class="client-tag">iFood</span>
+    <span class="client-tag">Tambasa Atacadistas</span>
+  </div>
+</div></section>
+
+<!-- RESPONSABILIDADES -->
+<section class="section section-alt"><div class="inner">
+  <div class="section-tag">Responsabilidades</div>
+  <h2 contenteditable="true">Comprometimento <em>mútuo.</em></h2>
+  <p class="section-desc" contenteditable="true">Para garantir o Go-Live em 7 dias e o início do teste A/B de 30 dias em maio.</p>
+  <div class="resp-grid">
+    <div class="resp-card"><h3>Awsales</h3>
+      <div class="resp-line" contenteditable="true">Onboarding completo e isento de taxas adicionais</div>
+      <div class="resp-line" contenteditable="true">Construção dos 3 agentes + base de conhecimento AGF</div>
+      <div class="resp-line" contenteditable="true">Integração nativa com HubSpot e WhatsApp API Oficial</div>
+      <div class="resp-line" contenteditable="true">Response Guard Rails configurado para contexto financeiro</div>
+      <div class="resp-line" contenteditable="true">Account Manager dedicado + dashboards de performance</div>
+    </div>
+    <div class="resp-card"><h3>AGF</h3>
+      <div class="resp-line" contenteditable="true">Fornecer acesso ao HubSpot (credenciais e permissões de API)</div>
+      <div class="resp-line" contenteditable="true">Disponibilizar número WhatsApp para ativação da API Oficial</div>
+      <div class="resp-line" contenteditable="true">Fornecer critérios de qualificação de high ticket e materiais de produto</div>
+      <div class="resp-line" contenteditable="true">Verificar disponibilidade de API/Webhook na plataforma Vinde</div>
+      <div class="resp-line" contenteditable="true">Validar os fluxos e aprovar a entrada em produção</div>
+    </div>
+  </div>
+</div></section>
+
+<!-- PRÓXIMOS PASSOS -->
+<section class="section"><div class="inner">
+  <div class="section-tag green">Próximos Passos</div>
+  <h2 contenteditable="true">Decisão até <em>terça-feira, dia 28.</em></h2>
+  <div class="steps-list">
+    <div class="step-card"><div class="step-icon blue">▶</div><div><div class="step-title" contenteditable="true">Revisão interna da proposta pela AGF</div><div class="step-desc" contenteditable="true">Vitor e o time avaliam a proposta e definem qual frente de negócio entra no teste inicial — SDR de high ticket ou recuperação de AGF+ — antes de escalar para os dois fluxos.</div></div></div>
+    <div class="step-card"><div class="step-icon blue">▶</div><div><div class="step-title" contenteditable="true">Reunião de retorno na terça-feira, dia 28</div><div class="step-desc" contenteditable="true">Discussão da proposta, esclarecimento de dúvidas e decisão final. Aprovação em abril garante o desconto de R$5.000 no setup e início da implementação em maio.</div></div></div>
+    <div class="step-card"><div class="step-icon green">✓</div><div><div class="step-title" contenteditable="true">Go-Live em 7 dias + 30 dias de teste A/B</div><div class="step-desc" contenteditable="true">SDR Agent, Cart Recovery e Meeting Keeper operando em produção, integrados ao HubSpot — com garantia de setup 100% reembolsável se o resultado não for atingido.</div></div></div>
+  </div>
+  <div class="reminder" contenteditable="true">Lembrete: se a Awsales não entregar eficiência operacional superior ao funil atual em 30 dias, <strong>os R$10.000 de setup são integralmente estornados</strong>. O risco é todo nosso.</div>
+</div></section>
+
+<!-- CTA -->
+<section class="cta-section"><div class="cta-inner">
+  <div class="cta-pre">Awsales · Service-as-a-Software</div>
+  <h2 contenteditable="true">O time enxuto da AGF merece <em>um SDR que nunca dorme.</em></h2>
+  <p class="cta-desc" contenteditable="true">Três pessoas não podem fazer o trabalho de dez. A Awsales não amplia o headcount — amplia a capacidade de conversão com o time que a AGF já tem.</p>
+  <div class="cta-contact"><div class="cta-name" contenteditable="true">Arthur Betônico</div><div class="cta-role" contenteditable="true">Head of Sales · Awsales</div></div>
+  <div class="cta-links">
+    <div class="cta-link"><div class="cta-link-val" contenteditable="true">arthur@awsales.io</div><div class="cta-link-label">E-mail de contato</div></div>
+    <div class="cta-link"><div class="cta-link-val" contenteditable="true">+55 31 99627-6090</div><div class="cta-link-label">WhatsApp</div></div>
+  </div>
+</div></section>
+
+<div class="footer">© 2026 Awsales by Aswork. Documento confidencial.</div>
+</body>
+</html>
